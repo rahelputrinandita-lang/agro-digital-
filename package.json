@@ -1,0 +1,16 @@
+{
+  "name": "digital-agriculture-pwa",
+  "version": "1.1.0",
+  "description": "PWA monitoring kondisi tanah (FC-28) dan pencahayaan tanaman (BH1750) terintegrasi dengan Blynk IoT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}
